@@ -1,0 +1,26 @@
+body{
+    background: linear-gradient(black,blue,black);
+    color: white;
+}
+h2{
+    color: rgb(157, 127, 255);
+}
+img{
+    width: 50vh;
+    height:50vh;
+}
+fieldset{
+    background:linear-gradient(black,blue,black);
+}
+img{
+    margin-top: 30px;
+    border-style:groove;
+    border-color: violet;
+    border-radius: 10px;
+}
+.field{
+    transition: transform 0.5s ease;
+}
+.field:hover{
+    transform: scale(1.1);
+}
